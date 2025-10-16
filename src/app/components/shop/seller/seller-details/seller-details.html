@@ -1,0 +1,7 @@
+<app-breadcrumb [breadcrumb]="breadcrumb" />
+
+@if(layout === 'basic_store_details'){
+<app-seller-details-basic [store]="(store$ | async)!" [filter]="filter" />
+} @if(layout === 'classic_store_details'){
+<app-seller-details-classic [store]="(store$ | async)!" [filter]="filter" />
+}

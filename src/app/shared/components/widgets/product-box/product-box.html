@@ -1,0 +1,13 @@
+@if(style() === 'horizontal' && themeOptionService.productBox === 'basic'){
+<app-basic-product-box [product]="product()!" [close]="close()" />
+} @if(style() === 'horizontal' && themeOptionService.productBox === 'premium'){
+<app-premium-product-box [product]="product()!" [close]="close()" />
+} @if(style() === 'horizontal' && themeOptionService.productBox === 'classic'){
+<app-classic-product-box [product]="product()!" [close]="close()" />
+} @if(style() === 'horizontal' && themeOptionService.productBox === 'standard'){
+<app-standard-product-box [product]="product()!" [close]="close()" />
+} @if(style() === 'horizontal' && themeOptionService.productBox === 'digital'){
+<app-digital-product-box [product]="product()!" [close]="close()" />
+} @if(style() === 'vertical'){
+<app-product-box-vertical [product]="product()!" />
+}
